@@ -1,0 +1,1 @@
+GEN_CSRCS += _140818365_p0_master1200_480x272.c _wifi_signal_icon_131484_alpha_45x45.c

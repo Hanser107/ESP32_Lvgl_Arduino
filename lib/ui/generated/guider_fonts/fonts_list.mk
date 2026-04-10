@@ -1,0 +1,1 @@
+GEN_CSRCS += lv_font_ArchitectsDaughter_18.c lv_font_ArchitectsDaughter_40.c
